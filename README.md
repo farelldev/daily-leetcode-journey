@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0973-k-closest-points-to-origin](https://github.com/farelldev/daily-leetcode-journey/tree/master/0973-k-closest-points-to-origin) |
 | [0994-rotting-oranges](https://github.com/farelldev/daily-leetcode-journey/tree/master/0994-rotting-oranges) |
 | [1046-last-stone-weight](https://github.com/farelldev/daily-leetcode-journey/tree/master/1046-last-stone-weight) |
+| [1091-shortest-path-in-binary-matrix](https://github.com/farelldev/daily-leetcode-journey/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1470-shuffle-the-array](https://github.com/farelldev/daily-leetcode-journey/tree/master/1470-shuffle-the-array) |
 | [1851-minimum-interval-to-include-each-query](https://github.com/farelldev/daily-leetcode-journey/tree/master/1851-minimum-interval-to-include-each-query) |
 | [1899-merge-triplets-to-form-target-triplet](https://github.com/farelldev/daily-leetcode-journey/tree/master/1899-merge-triplets-to-form-target-triplet) |
@@ -269,6 +270,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0783-minimum-distance-between-bst-nodes](https://github.com/farelldev/daily-leetcode-journey/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/farelldev/daily-leetcode-journey/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0994-rotting-oranges](https://github.com/farelldev/daily-leetcode-journey/tree/master/0994-rotting-oranges) |
+| [1091-shortest-path-in-binary-matrix](https://github.com/farelldev/daily-leetcode-journey/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/farelldev/daily-leetcode-journey/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## String
 |  |
@@ -497,6 +499,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/farelldev/daily-leetcode-journey/tree/master/0695-max-area-of-island) |
 | [0778-swim-in-rising-water](https://github.com/farelldev/daily-leetcode-journey/tree/master/0778-swim-in-rising-water) |
 | [0994-rotting-oranges](https://github.com/farelldev/daily-leetcode-journey/tree/master/0994-rotting-oranges) |
+| [1091-shortest-path-in-binary-matrix](https://github.com/farelldev/daily-leetcode-journey/tree/master/1091-shortest-path-in-binary-matrix) |
 ## Prefix Sum
 |  |
 | ------- |
