@@ -1,11 +1,10 @@
 class Solution:
     def canJump(self, nums: list[int]) -> bool:
-        farthest = 0
-        n = len(nums)
+        furthest = 0
 
-        for i in range(n):
-            if farthest >= n - 1: return True
-            if i > farthest: return False
+        for i in range(len(nums)):
+            if i > furthest: return False
+            if furthest >= len(nums) - 1: return True
 
-            if i + nums[i] > farthest:
-                farthest = i + nums[i]
+            if furthest < i + nums[i]:
+                furthest = i + nums[i]
