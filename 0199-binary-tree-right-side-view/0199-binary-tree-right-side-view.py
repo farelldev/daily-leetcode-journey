@@ -5,27 +5,22 @@
 #         self.left = left
 #         self.right = right
 class Solution:
-    def rightSideView(self, root: Optional[TreeNode]) -> List[int]:
-        traversal = []
-        q = collections.deque()
-        q.append(root)
+    def rightSideView(self, root: TreeNode | None) -> list[int]:
+        traversal, res = [], []
+        q = deque()
 
+        if root: q.append(root)
+        
         while q:
             level = []
-            qlen = len(q)
-
-            for i in range(qlen):
+            for i in range(len(q)):
                 node = q.popleft()
-
-                if node:
-                    level.append(node.val)
-                    q.append(node.left)
-                    q.append(node.right)
-
-            if level: traversal.append(level)
-
-        res = []
-        for i in traversal:
-            res.append(i[len(i)-1])
-
+                level.append(node.val)
+                if node.left: q.append(node.left)
+                if node.right: q.append(node.right)
+            traversal.append(level)
+        
+        for level in traversal:
+            res.append(level[-1])
+        
         return res
